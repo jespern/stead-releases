@@ -1,0 +1,7 @@
+# SSH allowed-signers for verifying this log's signed commits.
+#   git config gpg.ssh.allowedSignersFile allowed_signers
+#   git verify-commit HEAD          # or: git log --show-signature
+#
+# One line per authorized signer: <principal> <keytype> <base64 key>
+# This key is held in 1Password (vault, approval-gated) — not on disk.
+jesper@stead.cc ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOp2ZTHgE/8s3o07MZdhosGaTUfyOrxRV+pLN0gZCehk
